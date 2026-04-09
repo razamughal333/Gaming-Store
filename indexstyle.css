@@ -192,13 +192,13 @@
     text-decoration: none;
     margin-right: 4px;
     margin-left: 4px;
+    font-style: italic;
 }
-.hero-msg-link:hover {
-    font-weight: 550;
-}
+
 #laughing-emoji-1 {
     color: #e5a40c;
-    background-color: black;
+    /* background: linear-gradient(black 50%, transparent 50%); */
+    background-color: transparent;
     border-radius: 50px;
     border: 1px solid #e5a40c;
 }
