@@ -3,7 +3,9 @@
     font-family: Arial;
     border: border-box;
 }
-
+html {
+  scroll-behavior: smooth;
+}
 .navbar {
     height: 60px;
     background-color: #0f1111;
@@ -176,23 +178,33 @@
             /**Hero Section**/
 .hero-section {
     background-image: url(Hero-img.jpg);
-    height: 400px;
+    height: 350px;
     background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
 }
 
 .hero-msg {
     background-color: white;
+    /* transform: translateY(150px); */
+    position: relative;
+    font-size: 0.9rem;
+    width: 90%;
+    height: 30px;
     display: flex;
     align-items: center;
     justify-content: center;
-    transform: translateY(150px);
-    position: relative;
+
+    margin-bottom: 40px;
+
 }
 .hero-msg-link{
     text-decoration: none;
     margin-right: 4px;
     margin-left: 4px;
     font-style: italic;
+    color: #088bdd;
 }
 
 #laughing-emoji-1 {
@@ -231,3 +243,153 @@
     color: red;
     transform: scale(1.4);
 }
+
+    /**shop-section**/
+
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #0d1218;
+    /* padding: 20px 0px 20px 0px; */
+}
+
+.box {
+    width: 23%;
+    height: 300px;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 3px;
+}
+
+.box-img {
+    height: 200px;
+    padding: 1rem;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 3px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.box-content {
+    margin:0rem 1rem 0rem 1rem;
+}
+.box-content a {
+    color: #088bdd;
+    text-decoration: none;
+}
+
+            /**Footer**/
+footer {
+    margin-top: 1rem;
+}
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    height: 40px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.foot-panel2 {
+    height: 300px;
+    padding-top: 2rem;
+    background-color: #222F3D;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+.foot-panel2 h3 {
+    padding-bottom: 0.8rem;
+}
+.foot-panel2 ul a{
+    margin-top: 10px;
+    display: block;
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.foot-panel2 ul a:hover {
+    text-decoration: underline;
+}
+
+.foot-panel3 {
+    background-color: #222F3D;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-logo {
+    background-image: url(logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 50px;
+}
+
+.foot-panel4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0d1218;
+    height: 1rem;
+    padding-top: 20px;
+}
+.foot-panel4 a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.7rem;
+}
+
+.check {
+    font-size: 0.8rem;
+    color: #f3f3f3;
+}
+
+.copyr {
+    height: 3rem;
+    background-color: #0d1218;
+    font-size: 0.7rem;
+    display: flex;
+    justify-content: center;
+    align-items:first baseline;
+    color: white;
+    padding: 0.2rem;
+}
+
+
+.foot-panel3 h4 span {
+    opacity: 0;
+    animation: appear 2s infinite;
+    color: #f3f3f3;
+    font-weight: 600;
+}
+
+@keyframes appear {
+    0%   { opacity: 0; }
+    50%  { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+.foot-panel3 h4 span:nth-child(1)  { animation-delay: 0.00s; }
+.foot-panel3 h4 span:nth-child(2)  { animation-delay: 0.13s; }
+.foot-panel3 h4 span:nth-child(3)  { animation-delay: 0.26s; }
+.foot-panel3 h4 span:nth-child(4)  { animation-delay: 0.39s; }
+.foot-panel3 h4 span:nth-child(5)  { animation-delay: 0.52s; }
+.foot-panel3 h4 span:nth-child(6)  { animation-delay: 0.65s; }
+.foot-panel3 h4 span:nth-child(7)  { animation-delay: 0.78s; }
+.foot-panel3 h4 span:nth-child(8)  { animation-delay: 0.91s; }
+.foot-panel3 h4 span:nth-child(9)  { animation-delay: 1.04s; }
+.foot-panel3 h4 span:nth-child(10) { animation-delay: 1.17s; }
+.foot-panel3 h4 span:nth-child(11) { animation-delay: 1.30s; }
+.foot-panel3 h4 span:nth-child(12) { animation-delay: 1.43s; }
+.foot-panel3 h4 span:nth-child(13) { animation-delay: 1.56s; }
+.foot-panel3 h4 span:nth-child(14) { animation-delay: 1.69s; }
