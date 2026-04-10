@@ -7,9 +7,7 @@ html {
   scroll-behavior: smooth;
 }
 
-/* =============================================
-   NAVBAR
-   ============================================= */
+                            /*   NAVBAR    */
 .navbar {
     min-height: 60px;
     background-color: #0f1111;
@@ -155,9 +153,7 @@ html {
     flex-shrink: 0;
 }
 
-/* =============================================
-   2nd Panel
-   ============================================= */
+                                /*    2nd Panel   */
 .panel {
     display: flex;
     background-color: #222F3D;
@@ -190,9 +186,7 @@ html {
     color: orange;
 }
 
-/* =============================================
-   Hero Section
-   ============================================= */
+                                /* Hero Section   */
 .hero-section {
     background-image: url(Hero-img.jpg);
     height: 350px;
@@ -235,6 +229,7 @@ html {
 #laughing-emoji-1:hover {
     animation: laughEmoji 0.5s linear 0s infinite normal;
 }
+
 @keyframes laughEmoji {
     0%   { transform: scale(1) rotate(0deg); }
     25%  { transform: scale(1.3) rotate(10deg); }
@@ -258,9 +253,7 @@ html {
     transform: scale(1.4);
 }
 
-/* =============================================
-   Shop Section
-   ============================================= */
+                    /*   Shop Section    */
 .shop-section {
     display: flex;
     flex-wrap: wrap;
@@ -297,9 +290,7 @@ html {
     text-decoration: none;
 }
 
-/* =============================================
-   Footer
-   ============================================= */
+                            /* Footer   */
 footer {
     margin-top: 1rem;
 }
@@ -425,10 +416,7 @@ footer > a {
 .foot-panel3 h4 span:nth-child(14) { animation-delay: 1.69s; }
 
 
-/* =============================================
-   LARGE SCREENS (max-width: 1024px)
-   Slightly smaller text and elements, 3-column grid
-   ============================================= */
+            /*    LARGE SCREENS (max-width: 1024px)   */
 @media (max-width: 1024px) {
 
     .navbar {
@@ -499,11 +487,7 @@ footer > a {
 }
 
 
-/* =============================================
-   TABLET (max-width: 768px)
-   Search bar moves to second row, text scales down
-   2-column shop grid
-   ============================================= */
+                    /*    TABLET (max-width: 768px) */
 @media (max-width: 768px) {
 
     .navbar {
@@ -521,7 +505,7 @@ footer > a {
         height: 40px;
     }
 
-    /* Search drops to full-width second row */
+            /* Search drops to full-width second row */
     .nav-search {
         order: 5;
         width: 100%;
@@ -619,10 +603,7 @@ footer > a {
 }
 
 
-/* =============================================
-   MOBILE (max-width: 480px)
-   1-column shop grid, everything scaled down
-   ============================================= */
+                    /* MOBILE (max-width: 480px)*/
 @media (max-width: 480px) {
 
     .navbar {
