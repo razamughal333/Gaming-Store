@@ -313,6 +313,11 @@ footer {
     justify-content: center;
     font-size: 0.9rem;
 }
+footer > a {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
 
 .foot-panel2 {
     min-height: 300px;
@@ -752,5 +757,11 @@ footer {
 @media (max-width: 480px) {
     .hero-section {
         background-image: url(mobile-logo.png);
+    }
+}
+
+@media (max-width: 480px) {
+    .shop-section {
+    background-color: #061a43;
     }
 }
